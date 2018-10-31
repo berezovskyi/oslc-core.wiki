@@ -1,0 +1,121 @@
+##master-page:FrontPage
+#format wiki
+#language en
+#pragma section-numbers off
+## Mandatory OASIS header, do not move or remove next three lines:
+||NOTE: This wiki is provided by the [[http://www.oasis-open.org/|OASIS]] standards consortium as a collaborative tool for members of the [[http://www.oasis-open.org/committees/oslc-core/|OASIS Lifecycle Integration Core (OSLC Core) Technical Committee]], who are permited to post to these pages. As this is an official workspace of the TC, the [[http://www.oasis-open.org/who/intellectualproperty.php|OASIS IPR Policy]] and [[http://www.oasis-open.org/who/policies_procedures.php|other OASIS rules]] apply to its use.  To learn more about the work of the TC, send a comment, or join this effort, visit the [[http://www.oasis-open.org/committees/oslc-core/|OASIS Lifecycle Integration Core (OSLC Core) TC]] homepage. ||Wiki pages are transient documents, so intermediate edits may not be saved.  TC members should move all permanent work and stable artifacts to the TC's [[http://www.oasis-open.org/committees/documents.php?wg_abbrev=oslc-core|document repository]], where the archival work product of the TC also can be viewed by the public. ||
+
+= OSLC Core TC Wiki =
+
+== Next Meeting ==
+ * [[Meetings/Telecon2018.06.28]]
+
+== Working Documents ==
+The first set of 8 documents has been accepted as an OASIS multi-document committee specification. We are incorporating feedback from the domains committee and our own internal analysis and will publish a new version soon. We are also currently working on three new documents: Tracked Resource Set (adapted from previous specifications), Query (migrated from 2.0) and Configuration Management (migrated from the CCM technical committee draft).
+||Title ||Status ||Date of last status change ||Editor ||Reviewers ||
+||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/oslc-core.html|Overview 3.0]] ||Committee Specification ||Oct 4, 2018 ||Jim Amsden || ||
+||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/resource-preview.html|Resource Preview 3.0]] ||Committee Specification ||Oct 4, 2018 ||Jim Amsden || ||
+||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/dialogs.html|Delegated Dialogs 3.0]] ||Committee Specification ||Oct 4, 2018 ||Jim Amsden || ||
+||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/attachments.html|Attachments 3.0]] ||Committee Specification ||Oct 4, 2018 ||Jim Amsden || ||
+||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/supporting-docs/link-guidance.html|Linking Guidance 3.0]] ||Committee Specification ||Oct 4, 2018 ||Jim Amsden || ||
+||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/core-vocab.html|Core Vocabulary 3.0]] ||Committee Specification ||Oct 4, 2018 ||Jim Amsden || ||
+||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/discovery.html|Discovery 3.0]] ||Committee Specification ||Oct 4, 2018 ||Jim Amsden || ||
+||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/resource-shape.html|Resource Shapes 3.0]] ||Committee Specification ||Oct 4, 2018 ||Jim Amsden || ||
+||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/oslc-query.html|Query 3.0]] ||Ready for review ||Oct 4, 2018 ||David Honey || ||
+||[[https://tools.oasis-open.org/version-control/browse/wsvn/oslc-core/trunk/specs/config/oslc-config-mgt.html|Configuration Management 3.0]] ||Ready for review ||Oct 4, 2018 ||Nick Crossley || ||
+||[[https://tools.oasis-open.org/version-control/svn/oslc-core/trunk/specs/trs/tracked-resource-set.html|Tracked Resource Set 3.0]] ||In progress ||Oct 4, 2018 ||Nick Crossley || ||
+
+
+=== States ===
+ * Current primary reviewers '''in bold'''
+ * In progress - Document being edited
+ * TC review in progress - Document ready for review, emphasis on primary reviewers but all TC members encouraged to review
+ * Requires additional review - Primary reviews complete, all TC members encouraged to read through and provide any additional comments
+ * TC review complete - Ready to vote as Committee Draft
+
+== Supporting documentation ==
+ * [[https://www.oasis-open.org/policies-guidelines/tc-process#committeeDraft|Committee Draft OASIS Guidelines]] 
+ * [[https://www.oasis-open.org/policies-guidelines/tc-process#publicReview|Public Review OASIS Guidelines]]
+ * [[SpecWriterHandbook|Specification Writer's Handbook]]
+ * [[SpecRoadmap|Document and Specification Roadmap]]
+ * [[VocabStableURINotes|Vocabulary Stable URIs and Evolution Notes (inactive, concluded)]]
+ * Use Cases & Requirements
+  * [[VocabUseCases|Misc Vocabulary]]
+  * [[DelegatedUIUseCases|Delegated UI]]
+  * [[LinkingGuidanceRequirements|Linking Guidance]]
+  * [[Discovery|Discovery and Compatibility with 2.0]]
+   * [[Discovery/Scenarios|Discovery scenarios]]
+  * [[V2Compatibility|OSLC v2 Interoperability and Compatibility]]
+  * [[OslcAndLdp|OSLC and LDP Overlap]]
+  * [[URINamingGuidance|OSLC Core URI Naming Guidance]]
+
+'''How to submit review comments'''
+At this stage in our development it is critical that all TC members review the documents and provide feedback in a timely fashion. The preferred approach is to submit review comments by email to the core committee [[mailto:oslc-core@lists.oasis-open.org|email list]]. Alternatively you may also send a personal email to Jim.
+
+== Meetings ==
+=== Schedule ===
+'''Weekly meetings are held for 30 minutes on Thursdays at 10am US Eastern''' (see [[http://www.timeanddate.com/worldclock/fixedtime.html?msg=OSLC+Core+TC+meeting&iso=20140109T10&p1=43|time converter for other times]]).
+
+See [[https://www.oasis-open.org/apps/org/workgroup/oslc-core/calendar.php|OSLC Core TC Calendar]]
+
+See [[RecordingAttendence|Instructions for the chair to record attendance and update voter eligibility]]
+
+
+=== Previous Meetings ===
+ * [[Meetings/Telecon2018.09.27|Teleconference 2018.09.27]] (Not yet accepted)
+ * [[Meetings/Telecon2018.09.20|Teleconference 2018.09.20]]
+ * [[Meetings/Telecon2018.09.13|Teleconference 2018.09.13]]
+ * [[Meetings/Telecon2018.09.06|Teleconference 2018.09.06]]
+ * [[Meetings/Telecon2018.08.30|Teleconference 2018.08.30]]
+ * [[Meetings/Telecon2018.08.23|Teleconference 2018.08.23]] (Cancelled)
+ * [[Meetings/Telecon2018.08.16|Teleconference 2018.08.16]] (Cancelled)
+ * [[Meetings/Telecon2018.08.09|Teleconference 2018.08.09]]
+ * [[Meetings/Telecon2018.08.02|Teleconference 2018.08.02]]
+ * [[Meetings/Telecon2018.07.26|Teleconference 2018.07.26]] (Cancelled)
+ * [[Meetings/Telecon2018.07.19|Teleconference 2018.07.19]]
+ * [[Meetings/Telecon2018.07.12|Teleconference 2018.07.12]]
+ * [[Meetings/Telecon2018.07.05|Teleconference 2018.07.05]]
+ * [[Meetings/Telecon2018.06.28|Teleconference 2018.06.28]]
+ * [[Meetings/Telecon2018.06.21|Teleconference 2018.06.21]]
+ * [[Meetings/Telecon2018.06.14|Teleconference 2018.06.14]]
+ * [[Meetings/Telecon2018.06.07|Teleconference 2018.06.07]]
+ * [[Meetings/Telecon2018.05.31|Teleconference 2018.05.31]]
+ * [[Meetings/Telecon2018.05.24|Teleconference 2018.05.24]]
+ * [[Meetings/Telecon2018.05.17|Teleconference 2018.05.17]]
+ * [[Meetings/Telecon2018.05.10|Teleconference 2018.05.10]]
+ * [[Meetings/Telecon2018.05.03|Teleconference 2018.05.03]]
+ * [[Meetings/Telecon2018.04.26|Teleconference 2018.04.26]]
+ * [[Meetings/Telecon2018.04.19|Teleconference 2018.04.19]]
+ * [[Meetings/Telecon2018.04.12|Teleconference 2018.04.12]] (Cancelled)
+ * [[Meetings/Telecon2018.04.05|Teleconference 2018.04.05]]
+ * [[Meetings/Telecon2018.03.29|Teleconference 2018.03.29]]
+ * [[Meetings/Telecon2018.03.22|Teleconference 2018.03.22]]
+ * [[Meetings/Telecon2018.03.15|Teleconference 2018.03.15]]
+ * [[Meetings/Telecon2018.03.08|Teleconference 2018.03.08]]
+ * [[Meetings/Telecon2018.03.01|Teleconference 2018.03.01]]
+ * [[Meetings/Telecon2018.02.22|Teleconference 2018.02.22]]
+ * [[Meetings/Telecon2018.02.15|Teleconference 2018.02.15]]
+ * [[Meetings/Telecon2018.02.08|Teleconference 2018.02.08]] (Cancelled)
+ * [[Meetings/Telecon2018.02.01|Teleconference 2018.02.01]]
+ * [[Meetings/Telecon2018.01.25|Teleconference 2018.01.25]]
+ * [[Meetings/Telecon2018.01.18|Teleconference 2018.01.18]]
+ * [[Meetings/Telecon2018.01.11|Teleconference 2018.01.11]]
+ * [[Meetings/2017]]
+ * [[Meetings/2016]]
+ * [[Meetings/2015]]
+ * [[Meetings/2014]]
+ * [[Meetings/2013]]
+
+=== Scribes ===
+See [[Meetings/Scribes]]
+
+== References ==
+ * [[Help|Help information about this wiki]]
+ * [[http://docs.oasis-open.org/TChandbook/|OASIS: TC Handbook]]
+ * [[https://www.oasis-open.org/policies-guidelines/tc-process|OASIS: Technical Committee Process]]
+ * [[http://docs.oasis-open.org/specGuidelines/ndr/namingDirectives.html|OASIS: Directives for Filenames, URIs, Namespaces, and Metadata]]
+ * [[https://www.oasis-open.org/policies-guidelines/interoperability-guidelines|OASIS: Interoperability Guidelines]]
+ * [[https://www.oasis-open.org/policies-guidelines|OASIS: Policies and Guidelines]]
+
+== TC Home Page ==
+See [[https://www.oasis-open.org/committees/oslc-core/|OSLC Core TC]]
